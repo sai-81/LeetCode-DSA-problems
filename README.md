@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Tree
 |  |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -103,4 +105,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3884-first-matching-character-from-both-ends) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
