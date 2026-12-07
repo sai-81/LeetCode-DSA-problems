@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Sorting
 |  |
@@ -109,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
