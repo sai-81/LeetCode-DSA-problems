@@ -8,9 +8,6 @@ public:
         sort(nums.begin(),nums.end(),cmp);
         long long ans=1LL*abs(nums[n-1])*abs(nums[n-2]);
         long long r=1e5;
-        while(ans*r>LLONG_MAX){
-            r-=1;
-        }
         return ans*r;
     }
 };
