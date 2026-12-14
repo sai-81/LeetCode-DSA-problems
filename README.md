@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1357-apply-discount-every-n-orders) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2301-match-substring-after-replacement) |
@@ -130,8 +131,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## String Matching
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2301-match-substring-after-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
