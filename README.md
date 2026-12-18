@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Sliding Window
 |  |
 | ------- |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## String Matching
 |  |
@@ -148,4 +151,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
