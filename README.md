@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0319-bulb-switcher) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [3360-stone-removal-game](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3360-stone-removal-game) |
@@ -180,4 +181,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
