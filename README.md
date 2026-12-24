@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0085-maximal-rectangle) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -151,11 +152,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0085-maximal-rectangle) |
 | [2104-sum-of-subarray-ranges](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0085-maximal-rectangle) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -169,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0085-maximal-rectangle) |
 | [1992-find-all-groups-of-farmland](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Li Chao Tree
@@ -179,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0085-maximal-rectangle) |
 | [2104-sum-of-subarray-ranges](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Counting
 |  |
