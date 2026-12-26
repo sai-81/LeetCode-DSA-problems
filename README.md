@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0151-reverse-words-in-a-string](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0151-reverse-words-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0151-reverse-words-in-a-string](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0151-reverse-words-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3983-subsequence-after-one-replacement) |
