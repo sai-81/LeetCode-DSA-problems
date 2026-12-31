@@ -1,0 +1,76 @@
+class MyCircularDeque {
+    vector<int>q;
+    int size;
+    int f,r;
+public:
+    MyCircularDeque(int k) {
+        this->size=k;
+        f=0,r=-1;
+        q.resize(k);
+    }
+    bool isEmpty() {
+       return f==0&&r==-1;
+    }
+    bool isFull() {
+        return (r!=-1&&f==(r+1)%size);
+    }
+    bool insertFront(int value) {
+        if(isFull()) return false;
+        else f=(f-1+size)%size;
+        if(r==-1) r=f;
+        q[f]=value;
+       return true;
+    }
+    
+    bool insertLast(int value) {
+        if(isFull()) return false;
+        r=(r+1)%size;
+        q[r]=value;
+        return true;
+    }
+    
+    bool deleteFront() {
+        if(isEmpty()) return false;
+        if(f==r){
+            f=0,r=-1;
+        }
+        else f=(f+1)%size;
+        return true;
+    }
+    
+    bool deleteLast() {
+        if(isEmpty()) return false;
+        if(f==r){
+            f=0,r=-1;
+        }
+       else r=(r-1+size)%size;
+        return true;
+    }
+    
+    int getFront() {
+        if(isEmpty()) return -1;
+        return q[f];
+    }
+    
+    int getRear() {
+        if(isEmpty()||r==-1) return -1;
+        return q[r];
+    }
+    
+    
+    
+    
+};
+
+/**
+ * Your MyCircularDeque object will be instantiated and called as such:
+ * MyCircularDeque* obj = new MyCircularDeque(k);
+ * bool param_1 = obj->insertFront(value);
+ * bool param_2 = obj->insertLast(value);
+ * bool param_3 = obj->deleteFront();
+ * bool param_4 = obj->deleteLast();
+ * int param_5 = obj->getFront();
+ * int param_6 = obj->getRear();
+ * bool param_7 = obj->isEmpty();
+ * bool param_8 = obj->isFull();
+ */
