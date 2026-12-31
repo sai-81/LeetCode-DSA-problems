@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0085-maximal-rectangle) |
 | [0622-design-circular-queue](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0641-design-circular-deque) |
+| [1125-smallest-sufficient-team](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1125-smallest-sufficient-team) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0085-maximal-rectangle) |
+| [1125-smallest-sufficient-team](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1125-smallest-sufficient-team) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -228,10 +230,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0672-bulb-switcher-ii) |
+| [1125-smallest-sufficient-team](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1125-smallest-sufficient-team) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Bitmask
 |  |
 | ------- |
+| [1125-smallest-sufficient-team](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1125-smallest-sufficient-team) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Linked List
 |  |
