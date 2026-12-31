@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0085-maximal-rectangle) |
+| [0622-design-circular-queue](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0622-design-circular-queue) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0622-design-circular-queue) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
@@ -229,4 +231,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Linked List
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0622-design-circular-queue) |
+## Queue
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
