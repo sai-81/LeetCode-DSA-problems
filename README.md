@@ -247,4 +247,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0622-design-circular-queue](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0641-design-circular-deque) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
