@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0031-next-permutation) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0085-maximal-rectangle) |
 | [0622-design-circular-queue](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0622-design-circular-queue) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0031-next-permutation) |
 | [0151-reverse-words-in-a-string](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/0151-reverse-words-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sai-81/LeetCode-DSA-problems/tree/master/3884-first-matching-character-from-both-ends) |
